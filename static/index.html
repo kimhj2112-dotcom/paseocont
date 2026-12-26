@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f1420">
+  <title>paseocont — 내 컴퓨터들</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>paseocont</h1>
+      <p class="sub" id="updated">불러오는 중…</p>
+    </div>
+    <button class="icon-btn" id="refresh" title="다시 불러오기" aria-label="다시 불러오기">⟳</button>
+  </header>
+
+  <section class="summary" id="summary"></section>
+
+  <h2 class="section-title">컴퓨터 <span class="hint">Tailscale</span></h2>
+  <section class="machines" id="machines"></section>
+
+  <h2 class="section-title">프로젝트 <span class="hint">Paseo · 옵시디언</span></h2>
+  <div class="filters">
+    <div class="chips" id="machine-chips"></div>
+    <div class="chips" id="state-chips"></div>
+    <input type="search" id="search" placeholder="프로젝트 · 목적 검색" autocomplete="off">
+  </div>
+  <section class="projects" id="projects"></section>
+
+  <footer class="foot" id="foot"></footer>
+
+  <!-- 프로젝트 상세 -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet-body">
+      <header class="sheet-head">
+        <button class="icon-btn" id="sheet-close" aria-label="닫기">←</button>
+        <div class="grow">
+          <h2 id="sheet-title"></h2>
+          <p class="sub" id="sheet-sub"></p>
+        </div>
+      </header>
+      <div id="sheet-content"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

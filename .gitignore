@@ -1,0 +1,6 @@
+machines.local.json
+.env
+.venv/
+__pycache__/
+logs/
+node_modules/

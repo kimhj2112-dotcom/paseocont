@@ -1,0 +1,10 @@
+{
+  "_설명": "Tailscale에 붙은 컴퓨터는 저절로 보인다. 여기에는 고칠 것만 적는다. 이 PC에만 쓸 값은 machines.local.json(git 제외)에 같은 모양으로 적는다.",
+  "machines": {
+    "_예시-이름": {"label": "보이는 이름", "paseo": "100.x.y.z:6767 또는 wss://이름.tailnet.ts.net:6767", "hidden": false}
+  },
+  "extra": [],
+  "vault": {
+    "whatareaidoing": "프로젝트 대시보드"
+  }
+}
