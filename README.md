@@ -10,9 +10,9 @@ HTML · CSS · JavaScript + 파이썬(표준 라이브러리만). 설치할 것 
 
 | PC | 명령 | 주소 |
 |---|---|---|
-| 리눅스 | `./start.sh` | http://127.0.0.1:8850 |
-| 윈도우 | `start.cmd` 더블클릭 | http://127.0.0.1:8850 |
-| 폰 | (PC에서 한 번) `tailscale serve --bg --https=8850 http://127.0.0.1:8850` | https://rea.tail2e5475.ts.net:8850 |
+| 리눅스 | `./start.sh` | http://127.0.0.1:8860 |
+| 윈도우 | `start.cmd` 더블클릭 | http://127.0.0.1:8860 |
+| 폰 | (PC에서 한 번) `tailscale serve --bg --https=8860 http://127.0.0.1:8860` | https://rea.tail2e5475.ts.net:8860 |
 
 `whatareaidoing/start_all.py`에도 들어 있어서 「모두 켜기」로 같이 켜진다.
 서버는 127.0.0.1에만 열리고, 폰은 Tailscale(tailnet 안에서만)으로만 들어온다.
@@ -52,7 +52,7 @@ HTML · CSS · JavaScript + 파이썬(표준 라이브러리만). 설치할 것 
 ## PC마다 다른 값
 
 - 볼트: 윈도우 `G:\내 드라이브\ObsidianVault`, 리눅스 `~/ObsidianVault` (`PASEOCONT_VAULT`로 바꿈)
-- 포트 `PASEOCONT_PORT` (기본 8850), 묶는 주소 `PASEOCONT_BIND` (기본 127.0.0.1)
+- 포트 `PASEOCONT_PORT` (기본 8860), 묶는 주소 `PASEOCONT_BIND` (기본 127.0.0.1)
 - 윈도우는 `paseo.cmd` 대신 node로 Paseo 스크립트를 직접 부른다 (한글 · 줄바꿈 인자 깨짐 방지).
 
 ## 파일

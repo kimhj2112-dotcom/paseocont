@@ -7,8 +7,8 @@
 - 폰에서 프로젝트에 새 에이전트를 열거나(`paseo run`), 기존 에이전트에 말을 보내거나(`paseo send`),
   멈출(`paseo stop`) 수 있다.
 
-켜기:  python server.py            → http://127.0.0.1:8850
-폰:    https://<이 PC 이름>.<tailnet>.ts.net:8850  (tailscale serve --bg --https=8850 http://127.0.0.1:8850)
+켜기:  python server.py            → http://127.0.0.1:8860
+폰:    https://<이 PC 이름>.<tailnet>.ts.net:8860  (tailscale serve --bg --https=8860 http://127.0.0.1:8860)
 
 표준 라이브러리만 쓴다. 서버는 127.0.0.1에만 열리고, 폰은 Tailscale(tailnet 안에서만)로만 들어온다.
 """
@@ -36,7 +36,7 @@ WINDOWS = os.name == "nt"
 HERE = Path(__file__).resolve().parent
 STATIC = HERE / "static"
 HOME = Path.home()
-PORT = int(os.environ.get("PASEOCONT_PORT", "8850"))
+PORT = int(os.environ.get("PASEOCONT_PORT", "8860"))
 PASEO_PORT = 6767
 AGENT_LABEL = "source=paseocont"
 
